@@ -1,6 +1,8 @@
 **How to solve screen autoscaling problem**
 
-Look at [Francesco Bonizzi' FbonizziMonoGame libraties "game dev pack"](https://github.com/FrancescoBonizzi/FbonizziMonoGame). IMHO This lib is handy (useful) thing.
+Look at [Francesco Bonizzi' FbonizziMonoGame libraties "game dev pack"](https://github.com/FrancescoBonizzi/FbonizziMonoGame). 
+
+IMHO, this/that lib is very handy (useful) thing for improving mt's "game mechanics". :) 
 
 ## Little description (EN)
 
