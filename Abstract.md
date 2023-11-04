@@ -1,4 +1,4 @@
-**Welcome to the [m][t] micro-wiki! :)**
+**Abstract**
 
 This is MINIMAL UWP Terraria app. It's my own attempt to RnD of Terraria XNA game mechanics.
 
