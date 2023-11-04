@@ -1,4 +1,5 @@
-MT Branches micro-description
+**MT Branches micro-description**
+
 - mt1-pre-alpha-uwp Reversed and "[m]odded" [t]erraria 1.0-pre-alpha , uwp edition  
 
 - mt1-beta-uwp Reversed and "[m]odded" [t]erraria 1.0-pre-alpha , uwp edition
