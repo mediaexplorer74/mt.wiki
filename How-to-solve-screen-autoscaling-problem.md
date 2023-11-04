@@ -1,11 +1,10 @@
 **How to solve screen autoscaling problem**
 
-Look at https://github.com/Francesc
-oBonizzi/FbonizziMonoGame. IMHO This lib is handy (useful) thing.
+Look at [Francesco Bonizzi' FbonizziMonoGame libraties "game dev pack"](https://github.com/FrancescoBonizzi/FbonizziMonoGame). IMHO This lib is handy (useful) thing.
 
 ## Little description (EN)
 
-Logo[ FbonizziMonoGame](https://github.com/FrancescoBonizzi/FbonizziMonoGame#-fbonizzimonogame)
+Logo[FbonizziMonoGame](https://github.com/FrancescoBonizzi/FbonizziMonoGame#-fbonizzimonogame)
 These are some libraries that I built over MonoGame Framework to make my games. You can find them on Windows Store and Android Play Store by searching for Francesco Bonizzi.
 
 All my games are totally free and open source, you can find them in my other repositories. Actually, my games are:
